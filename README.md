@@ -1,9 +1,5 @@
-<!--
-  ZHAO FOOD CHEMISTRY LAB · GitHub organization profile
-  Setup: create a PUBLIC repo named ".github" in the org, then put this file at
-         profile/README.md and the assets folder at profile/assets/
-  Replace YOUR-ORG below with the org's GitHub handle.
--->
+
+
 
 <p align="center">
   <a href="https://jzhao.sdsu.edu/">
@@ -34,12 +30,12 @@
 <img src="./assets/h03.svg" width="100%" alt="03 Featured Projects"/>
 
 <p align="center">
-  <a href="https://github.com/YOUR-ORG/foodprot"><img src="./assets/card-foodprot.svg" width="49%" alt="FoodProt"/></a>
-  <a href="https://github.com/YOUR-ORG/bitterpredict"><img src="./assets/card-bitterpredict.svg" width="49%" alt="BitterPredict"/></a>
-  <a href="https://github.com/YOUR-ORG/microalgae"><img src="./assets/card-microalgae.svg" width="49%" alt="Microalgae"/></a>
-  <a href="https://github.com/YOUR-ORG/pea-protein"><img src="./assets/card-pea.svg" width="49%" alt="Pea Protein"/></a>
-  <a href="https://github.com/YOUR-ORG/rtd-coffee"><img src="./assets/card-coffee.svg" width="49%" alt="RTD Coffee"/></a>
-  <a href="https://github.com/YOUR-ORG/hop-alternatives"><img src="./assets/card-hops.svg" width="49%" alt="Hop Alternatives"/></a>
+  <a href="https://github.com/zhaolab/foodprot"><img src="./assets/card-foodprot.svg" width="49%" alt="FoodProt"/></a>
+  <a href="https://github.com/zhaolab/bitterpredict"><img src="./assets/card-bitterpredict.svg" width="49%" alt="BitterPredict"/></a>
+  <a href="https://github.com/zhaolab/microalgae"><img src="./assets/card-microalgae.svg" width="49%" alt="Microalgae"/></a>
+  <a href="https://github.com/zhaolab/pea-protein"><img src="./assets/card-pea.svg" width="49%" alt="Pea Protein"/></a>
+  <a href="https://github.com/zhaolab/rtd-coffee"><img src="./assets/card-coffee.svg" width="49%" alt="RTD Coffee"/></a>
+  <a href="https://github.com/zhaolab/hop-alternatives"><img src="./assets/card-hops.svg" width="49%" alt="Hop Alternatives"/></a>
 </p>
 
 <p align="center"><img src="./assets/guac.svg" width="100%" alt="Also cooked up in this lab: Space Guacamole"/></p>
