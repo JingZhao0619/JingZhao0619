@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96">
+<defs><linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#B39DFF"/><stop offset="1" stop-color="#B39DFF" stop-opacity="0"/></linearGradient>
+<filter id="g"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<style>.sweep{animation:sw 4s ease-in-out infinite}@keyframes sw{0%{transform:translateX(0)}100%{transform:translateX(860px)}}</style>
+<text x="4" y="78" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="84" font-weight="900" fill="none" stroke="#B39DFF" stroke-width="1.6" stroke-opacity=".9">05</text>
+<text x="132" y="46" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" fill="#B39DFF" letter-spacing="1">Toolkit</text>
+<text x="134" y="74" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" fill="#8B93A7">// what we work with</text>
+<rect x="132" y="86" width="1060" height="2" fill="url(#ln)"/>
+<g class="sweep"><rect x="132" y="84" width="90" height="6" rx="3" fill="#B39DFF" filter="url(#g)"/></g>
+</svg>

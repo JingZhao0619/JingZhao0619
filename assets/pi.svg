@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#fff" opacity=".07"/></pattern>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A0E1A"/><stop offset="1" stop-color="#1B0A12"/></linearGradient>
+
+<linearGradient id="mono" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF5A5F"/><stop offset="1" stop-color="#F2A93B"/></linearGradient>
+<radialGradient id="pg" cx="0" cy=".5" r=".6"><stop offset="0" stop-color="#A6192E" stop-opacity=".45"/><stop offset="1" stop-color="#A6192E" stop-opacity="0"/></radialGradient></defs>
+<style>
+.float{animation:float 7s ease-in-out infinite}
+.float2{animation:float 9s ease-in-out infinite reverse}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 26s linear infinite}
+.spinr{transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tw{animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.12}50%{opacity:.95}}
+.flow{stroke-dasharray:10 12;animation:flow 5s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-220}}
+.blink{animation:blink 1s steps(2,start) infinite}
+@keyframes blink{to{visibility:hidden}}
+</style>
+<rect width="1200" height="320" rx="22" fill="url(#bg)"/><rect width="1200" height="320" rx="22" fill="url(#pg)"/><rect width="1200" height="320" rx="22" fill="url(#dots)"/>
+<circle cx="170" cy="160" r="112" fill="none" stroke="#F2A93B" stroke-opacity=".45" stroke-dasharray="2 9" class="spin"/>
+<path d="M72,160 a98,98 0 1,0 196,0 a98,98 0 1,0 -196,0" fill="none" stroke="url(#mono)" stroke-opacity=".5" stroke-width="1.5"/>
+<circle r="7" fill="#F2A93B" filter="url(#glow)"><animateMotion dur="6s" repeatCount="indefinite" path="M72,160 a98,98 0 1,0 196,0 a98,98 0 1,0 -196,0"/></circle>
+<circle cx="170" cy="160" r="80" fill="#10131E" stroke="url(#mono)" stroke-width="4"/>
+<text x="170" y="182" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="62" font-weight="900" fill="url(#mono)">JZ</text>
+<text x="340" y="66" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" letter-spacing="5" fill="#F2A93B">PRINCIPAL INVESTIGATOR</text>
+<text x="338" y="118" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="50" font-weight="900" fill="#FFFFFF">Dr. Jing Zhao</text>
+<text x="340" y="150" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" fill="#E6E9F2">Associate Professor  ·  Coordinator, M.S. in Food Science Program</text>
+<text x="340" y="174" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#8B93A7">School of Exercise &amp; Nutritional Sciences  ·  San Diego State University</text>
+<rect x="340" y="196" width="48" height="22" rx="6" fill="#F2A93B" fill-opacity=".15" stroke="#F2A93B" stroke-opacity=".6"/><text x="364" y="211" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#F2A93B">PhD</text><text x="402" y="212" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15.5" fill="#C9CEDB">Animal &amp; Food Sciences — University of Kentucky</text><rect x="340" y="228" width="48" height="22" rx="6" fill="#2BD4A4" fill-opacity=".15" stroke="#2BD4A4" stroke-opacity=".6"/><text x="364" y="243" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#2BD4A4">BS</text><text x="402" y="244" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15.5" fill="#C9CEDB">Food Quality &amp; Safety  ·  Marketing — China Agricultural University</text><rect x="340" y="260" width="48" height="22" rx="6" fill="#7AA2FF" fill-opacity=".15" stroke="#7AA2FF" stroke-opacity=".6"/><text x="364" y="275" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#7AA2FF">ORG</text><text x="402" y="276" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15.5" fill="#C9CEDB">American Chemical Society  ·  IFT  ·  Southern California IFT Section</text>
+<rect width="1200" height="320" rx="22" fill="none" stroke="#fff" stroke-opacity=".08"/>
+</svg>

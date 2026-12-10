@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="259" height="36" viewBox="0 0 259 36">
+<defs><linearGradient id="v" x1="0" x2="1"><stop offset="0" stop-color="#2BD4A4"/><stop offset="1" stop-color="#2BD4A4" stop-opacity=".75"/></linearGradient></defs>
+<rect width="259" height="36" rx="8" fill="#0A0E1A"/>
+<rect x="105" width="154" height="36" rx="8" fill="url(#v)"/><rect x="105" width="10" height="36" fill="#2BD4A4"/>
+<circle cx="14" cy="18" r="4" fill="#2BD4A4"/>
+<text x="26" y="23" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" font-weight="700" letter-spacing="1.5" fill="#C9CEDB">CONTACT</text>
+<text x="119" y="23.5" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#0A0E1A">jzhao2@sdsu.edu</text>
+</svg>
